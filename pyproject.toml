@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-list-app"
+version = "0.1.0"
+description = "A beautiful personal todo list app with Streamlit and SQLite"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Rajesh"}
+]
+keywords = ["todo", "streamlit", "productivity", "task-manager"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Office/Business :: Scheduling",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Framework :: Streamlit",
+]
+dependencies = [
+    "streamlit>=1.28.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build",
+    "twine",
+]
+
+[project.urls]
+Homepage = "https://github.com/rajesh/todo-list-app"
+Repository = "https://github.com/rajesh/todo-list-app"
+
+[tool.setuptools]
+py-modules = ["app"]
+
+[tool.setuptools.package-data]
+"*" = ["*.html", "*.css", "*.js"]
